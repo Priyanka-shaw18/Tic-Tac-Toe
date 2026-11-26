@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Front Page</title>
+    <link rel="stylesheet" href="Front.css">
+</head>
+<body>
+    <div class="boxmodel">
+    <h1 id="heading"><i>Tic-Tac-Toe</i></h1>
+    <div class="container">
+        <img src="tic-tac-toe-png (2).png">
+        <div class="right-box">
+            <div id="computer" class="box">With Computer</div>
+            <div id="friend" class="box">Pass & Play</div>
+        </div>
+    </div>
+    </div>
+    <script>
+        document.getElementById("friend").addEventListener("click",function(){
+            window.location.href="Pass&Play.html";
+        })
+        document.getElementById("computer").addEventListener("click",function(){
+            window.location.href="Computer.html";
+        })
+    </script>
+</body>
+</html>
